@@ -15,7 +15,7 @@ Right-click a **desktop icon** and you still get the original Windows menu (Open
 
 ## Download
 
-**[⬇ Download the latest release](https://github.com/Arfat9715/pip-menu/releases/latest)** — grab `PipMenu.zip`, unzip it anywhere, and double-click **PipMenu.exe**.
+**[<img src="https://github.githubassets.com/images/icons/emoji/unicode/2b07.png" alt="" width="20" height="20" align="middle" valign="middle"> Download the latest release](https://github.com/Arfat9715/pip-menu/releases/latest)** — grab `PipMenu.zip`, unzip it anywhere, and double-click **PipMenu.exe**.
 
 Windows SmartScreen may warn because the exe is unsigned: click **More info → Run anyway**. A welcome balloon appears, a PIP MENU icon sits in the system tray, and right-clicking empty desktop opens the glass menu. Nothing is installed and nothing permanent is changed.
 
