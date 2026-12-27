@@ -2,10 +2,7 @@
 
 <p align="center"><img src="docs/images/pipmenu-demo.svg" width="100%" alt="PIP MENU demo: right-click the Windows desktop and Liquid Glass floating islands open, with search, quick tiles, pinned apps and system actions"/></p>
 
-<p align="center">
-  <a href="https://github.com/Arfat9715/pip-menu/releases/latest"><img src="https://img.shields.io/badge/Download-PIP%20MENU-111111?style=flat-square" alt="Download PIP MENU" height="36"/></a>
-  <a href="README.bn.md"><img src="https://img.shields.io/badge/README-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE-111111?style=flat-square" alt="বাংলা README" height="36"/></a>
-</p>
+<p align="center"><a href="https://github.com/Arfat9715/pip-menu/releases/latest"><img src="https://img.shields.io/badge/Download-PIP_MENU-111111?style=for-the-badge" alt="Download PIP MENU" height="36" align="middle" valign="middle"/></a> <a href="README.bn.md"><img src="https://img.shields.io/badge/Read_in-Bangla-111111?style=for-the-badge" alt="Read in Bangla" height="36" align="middle" valign="middle"/></a></p>
 
 **PIP MENU is a free, open-source Liquid Glass replacement for the Windows desktop right-click menu, written in Rust.** Right-click an empty area of your desktop and floating glass islands open instead of the plain Windows context menu — with live search, quick tiles, pinned favourite apps, wallpaper tools, system actions and power controls, all in one menu. No "Show more options" second click, no icon-only rows, no promoted or AI junk entries.
 
