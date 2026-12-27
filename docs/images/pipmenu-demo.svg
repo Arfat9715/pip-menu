@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="PIP MENU demo: right-click the desktop and Liquid Glass floating islands open">
+<title>PIP MENU — Liquid Glass desktop right-click menu for Windows</title>
+<defs>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b1b5e"/><stop offset=".45" stop-color="#7a1e63"/><stop offset=".75" stop-color="#c7334e"/><stop offset="1" stop-color="#123a5e"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2030" stop-opacity=".88"/><stop offset="1" stop-color="#0b0e18" stop-opacity=".94"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f7bff"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="38"/></filter>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000" flood-opacity=".45"/></filter>
+<style>.row{font:600 16px 'Segoe UI',system-ui,sans-serif;fill:#f4f7ff}.hint{font:500 13px 'Segoe UI',system-ui,sans-serif;fill:#aeb9d4}.tile{font:600 13px 'Segoe UI',system-ui,sans-serif;fill:#f4f7ff;text-anchor:middle}.cap{font:800 44px 'Segoe UI',system-ui,sans-serif;fill:#fff}.sub{font:500 19px 'Segoe UI',system-ui,sans-serif;fill:#dbe4ff}.ico{font:500 12px 'Segoe UI',system-ui,sans-serif;fill:#eef2ff;text-anchor:middle}</style>
+</defs>
+<rect width="1200" height="675" fill="url(#wall)"/>
+<circle cx="180" cy="120" r="210" fill="#4f7cff" opacity=".55" filter="url(#soft)"/>
+<circle cx="1010" cy="560" r="240" fill="#19c2a6" opacity=".4" filter="url(#soft)"/>
+<circle cx="760" cy="60" r="180" fill="#ff5f8f" opacity=".5" filter="url(#soft)"/>
+
+<rect x="42" y="52" width="52" height="52" rx="14" fill="#5aa2ff" opacity=".92"/><circle cx="68" cy="78" r="11" fill="#fff" opacity=".9"/><text x="68" y="124" class="ico">This PC</text>
+<rect x="42" y="156" width="52" height="52" rx="14" fill="#39c6a5" opacity=".92"/><circle cx="68" cy="182" r="11" fill="#fff" opacity=".9"/><text x="68" y="228" class="ico">Recycle Bin</text>
+<rect x="42" y="260" width="52" height="52" rx="14" fill="#f2c94c" opacity=".92"/><circle cx="68" cy="286" r="11" fill="#fff" opacity=".9"/><text x="68" y="332" class="ico">Documents</text>
+<rect x="42" y="364" width="52" height="52" rx="14" fill="#b388ff" opacity=".92"/><circle cx="68" cy="390" r="11" fill="#fff" opacity=".9"/><text x="68" y="436" class="ico">Pictures</text>
+<text x="150" y="560" class="cap">PIP MENU</text><text x="152" y="596" class="sub">Right-click your desktop. Liquid Glass islands open.</text>
+<g filter="url(#shadow)" opacity="1">
+<animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;.84;.9;.94;.98;1" dur="12s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 14;0 26;0 0;0 0" keyTimes="0;.84;.9;.94;.98;1" dur="12s" repeatCount="indefinite"/>
+
+<rect x="560" y="38" width="340" height="112" rx="24" fill="url(#glass)"/>
+<rect x="574" y="52" width="312" height="38" rx="13" fill="#000" opacity=".38"/><text x="590" y="77" class="row" opacity=".75">Search actions…</text>
+<rect x="574" y="98" width="72" height="42" rx="13" fill="#fff" opacity=".12"/><circle cx="610" cy="112" r="7" fill="#cfe0ff"/><text x="610" y="133" class="tile">Refresh</text>
+<rect x="654" y="98" width="72" height="42" rx="13" fill="#fff" opacity=".12"/><circle cx="690" cy="112" r="7" fill="#cfe0ff"/><text x="690" y="133" class="tile">Copy</text>
+<rect x="734" y="98" width="72" height="42" rx="13" fill="#fff" opacity=".12"/><circle cx="770" cy="112" r="7" fill="#cfe0ff"/><text x="770" y="133" class="tile">Paste</text>
+<rect x="814" y="98" width="72" height="42" rx="13" fill="#fff" opacity=".12"/><circle cx="850" cy="112" r="7" fill="#cfe0ff"/><text x="850" y="133" class="tile">Screenshot</text>
+<rect x="560" y="162" width="340" height="268" rx="24" fill="url(#glass)"/>
+<rect x="570" y="168" width="320" height="30" rx="11" fill="url(#accent)" opacity=".85">
+<animate attributeName="y" values="168;168;234;234;300;300;168" keyTimes="0;.3;.38;.55;.63;.85;1" dur="12s" repeatCount="indefinite"/></rect>
+<circle cx="582" cy="185" r="8" fill="#cfe0ff"/><text x="602" y="190" class="row">View</text><text x="878" y="190" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="217" r="8" fill="#cfe0ff"/><text x="602" y="222" class="row">Sort by</text><text x="878" y="222" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="249" r="8" fill="#cfe0ff"/><text x="602" y="254" class="row">Undo Delete</text><text x="878" y="254" text-anchor="end" class="hint">Ctrl+Z</text>
+<circle cx="582" cy="281" r="8" fill="#cfe0ff"/><text x="602" y="286" class="row">Open in Terminal</text><text x="878" y="286" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="313" r="8" fill="#cfe0ff"/><text x="602" y="318" class="row">New</text><text x="878" y="318" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="345" r="8" fill="#cfe0ff"/><text x="602" y="350" class="row">Go To</text><text x="878" y="350" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="377" r="8" fill="#cfe0ff"/><text x="602" y="382" class="row">Clipboard history</text><text x="878" y="382" text-anchor="end" class="hint">Win+V</text>
+<circle cx="582" cy="409" r="8" fill="#cfe0ff"/><text x="602" y="414" class="row">Recent files</text><text x="878" y="414" text-anchor="end" class="hint">›</text>
+<rect x="560" y="442" width="340" height="204" rx="24" fill="url(#glass)"/>
+<circle cx="582" cy="465" r="8" fill="#cfe0ff"/><text x="602" y="470" class="row">Next wallpaper</text><text x="878" y="470" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="497" r="8" fill="#cfe0ff"/><text x="602" y="502" class="row">Personalize</text>
+<circle cx="582" cy="529" r="8" fill="#ff7a72"/><text x="602" y="534" class="row">Empty Recycle Bin</text>
+<circle cx="582" cy="561" r="8" fill="#cfe0ff"/><text x="602" y="566" class="row">System Tools</text><text x="878" y="566" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="593" r="8" fill="#ff7a72"/><text x="602" y="598" class="row">Power</text><text x="878" y="598" text-anchor="end" class="hint">›</text>
+<circle cx="582" cy="625" r="8" fill="#cfe0ff"/><text x="602" y="630" class="row">PIP MENU settings</text>
+<rect x="912" y="162" width="92" height="268" rx="24" fill="url(#glass)"/><text x="958" y="190" class="tile" opacity=".8">PINNED</text>
+<rect x="934" y="204" width="48" height="48" rx="14" fill="#2f7bff"/><circle cx="958" cy="228" r="9" fill="#fff"/>
+<rect x="934" y="258" width="48" height="48" rx="14" fill="#8b5cf6"/><circle cx="958" cy="282" r="9" fill="#fff"/>
+<rect x="934" y="312" width="48" height="48" rx="14" fill="#19c2a6"/><circle cx="958" cy="336" r="9" fill="#fff"/>
+<rect x="934" y="366" width="48" height="48" rx="14" fill="#f2994a"/><circle cx="958" cy="390" r="9" fill="#fff"/>
+</g>
+<circle cx="520" cy="300" r="6" fill="none" stroke="#fff" stroke-width="3" opacity="0">
+<animate attributeName="r" values="6;6;34;34" keyTimes="0;.1;.18;1" dur="12s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;.09;.11;.2;1" dur="12s" repeatCount="indefinite"/></circle>
+<g>
+<animateTransform attributeName="transform" type="translate" values="300 430;520 300;520 300;700 250;700 250;820 360;520 300;300 430" keyTimes="0;.1;.16;.34;.5;.66;.9;1" dur="12s" repeatCount="indefinite"/>
+<path d="M0 0 L0 44 L13 33 L20 50 L28 46 L21 30 L38 30 Z" fill="#fff" stroke="#10131f" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>

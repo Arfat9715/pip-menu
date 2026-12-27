@@ -1,0 +1,6 @@
+/target/
+PipMenu.exe
+PipMenu.zip
+PipMenu-source.zip
+.linker-libs/
+*.pdb
