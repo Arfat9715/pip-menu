@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: PIP MENU Wiki
+    url: https://github.com/Arfat9715/pip-menu/wiki
+    about: Install guide, settings explained and troubleshooting
+  - name: Security problem?
+    url: https://github.com/Arfat9715/pip-menu/security/policy
+    about: Please report vulnerabilities privately, not as a public issue
