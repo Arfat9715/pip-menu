@@ -1,6 +1,6 @@
 # PIP MENU — Liquid Glass Desktop Right-Click Menu for Windows
 
-<p align="center"><img src="docs/images/pipmenu-demo.svg" width="100%" alt="PIP MENU demo: right-click the Windows desktop and Liquid Glass floating islands open, with search, quick tiles, pinned apps and system actions"/></p>
+<p align="center"><img src="docs/images/pipmenu-demo.gif" width="100%" alt="PIP MENU demo: right-click the Windows desktop and Liquid Glass floating islands open, with search, quick tiles, pinned apps and system actions"/></p>
 
 <p align="center">
   <a href="https://github.com/Arfat9715/pip-menu/releases/latest"><img src="https://img.shields.io/badge/Download-PIP%20MENU-111111?style=flat-square" alt="Download PIP MENU" height="36"/></a>
